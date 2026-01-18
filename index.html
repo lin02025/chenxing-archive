@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>辰星五国全维度档案 - 总索引（含高维文明背景）</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.8;
+        }
+        /* 顶部导航 */
+        .top-nav {
+            background-color: #1a237e;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.15);
+        }
+        .top-nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        .top-nav li {
+            margin: 0 12px;
+        }
+        .top-nav a {
+            display: block;
+            color: #fff;
+            text-decoration: none;
+            padding: 18px 25px;
+            font-size: 17px;
+            font-weight: 500;
+            transition: all 0.3s;
+            border-radius: 4px;
+        }
+        .top-nav a:hover {
+            background-color: #3949ab;
+            transform: translateY(-2px);
+        }
+        /* 容器 */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 30px;
+        }
+        /* 标题区 */
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .header h1 {
+            font-size: 36px;
+            color: #1a237e;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 19px;
+            color: #666;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        /* 辰星参数板块 */
+        .chenxing-params {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 35px;
+            margin-bottom: 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        .chenxing-params h2 {
+            color: #1a237e;
+            margin-bottom: 25px;
+            font-size: 24px;
+            border-left: 5px solid #5c6bc0;
+            padding-left: 18px;
+        }
+        .param-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .param-item {
+            background-color: #e8eaf6;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .param-item h3 {
+            color: #3949ab;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .param-item p {
+            color: #444;
+            font-size: 16px;
+        }
+        /* 高维文明板块 */
+        .high-dim-civilization {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 35px;
+            margin-bottom: 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        .high-dim-civilization h2 {
+            color: #1a237e;
+            margin-bottom: 25px;
+            font-size: 24px;
+            border-left: 5px solid #5c6bc0;
+            padding-left: 18px;
+        }
+        .civilization-content {
+            margin-bottom: 20px;
+        }
+        .civilization-content h3 {
+            color: #263238;
+            font-size: 20px;
+            margin: 20px 0 10px;
+        }
+        .civilization-content p, .civilization-content ul {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 15px;
+        }
+        .civilization-content ul {
+            margin-left: 30px;
+        }
+        /* 国家卡片容器 */
+        .country-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        /* 国家卡片 */
+        .country-card {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        .country-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+        .country-card h2 {
+            font-size: 24px;
+            color: #1a237e;
+            margin-bottom: 12px;
+            border-left: 4px solid #5c6bc0;
+            padding-left: 15px;
+        }
+        .country-card .tag {
+            display: inline-block;
+            background-color: #e8eaf6;
+            color: #3949ab;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .country-card p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+        .country-card .btn {
+            display: inline-block;
+            background-color: #3949ab;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+        .country-card .btn:hover {
+            background-color: #1a237e;
+        }
+        /* 底部信息 */
+        .footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #eee;
+            margin-top: 50px;
+        }
+        .footer p {
+            font-size: 15px;
+            color: #888;
+        }
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 28px;
+            }
+            .header p {
+                font-size: 17px;
+            }
+            .country-cards, .param-grid {
+                grid-template-columns: 1fr;
+            }
+            .top-nav a {
+                padding: 12px 18px;
+                font-size: 15px;
+            }
+            .chenxing-params, .high-dim-civilization {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html" target="_self">总索引</a></li>
+            <li><a href="chenyao.html" target="_self">宸曜共和国</a></li>
+            <li><a href="yaoqiong.html" target="_self">曜穹联邦</a></li>
+            <li><a href="ouluoba.html" target="_self">欧罗巴王国</a></li>
+            <li><a href="lanyu.html" target="_self">岚域联合体</a></li>
+            <li><a href="cangming.html" target="_self">沧溟帝国</a></li>
+            <li><a href="lanzhou.html" target="_self">澜洲同盟</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- 标题区 -->
+        <div class="header">
+            <h1>第五轮回・黑玄纪 辰星五国全维度档案</h1>
+            <p>原创现实对标版 | 含高维侵略文明背景 + 辰星核心参数 | 涵盖基础国情、文明传承、核心科技等八大维度</p>
+        </div>
+
+        <!-- 辰星核心参数板块 -->
+        <div class="chenxing-params">
+            <h2>一、辰星核心数值参数</h2>
+            <div class="param-grid">
+                <div class="param-item">
+                    <h3>基础几何参数</h3>
+                    <p>赤道半径：6873.6km | 表面积：5.81×10⁸km²</p>
+                    <p>海洋占比：65.7% | 陆地占比：34.3%</p>
+                    <p>平均重力：1.06倍地球重力（10.32~10.6m/s²）</p>
+                </div>
+                <div class="param-item">
+                    <h3>自转与轨道参数</h3>
+                    <p>自转周期：24.5小时 | 公转周期：380天</p>
+                    <p>黄赤交角：23° | 轨道半长轴：1.06AU</p>
+                    <p>恒星辐射：1.32倍太阳常数（S⊙）</p>
+                </div>
+                <div class="param-item">
+                    <h3>环境与生态参数</h3>
+                    <p>地表平均温度：16.5℃ | 极端温度：-45℃~48℃</p>
+                    <p>总水量：1.8×10¹⁸m³ | 淡水占比：2.8%</p>
+                    <p>总人口：80亿 | 生命存在范围：地表至地下5km</p>
+                </div>
+                <div class="param-item">
+                    <h3>其他关键参数</h3>
+                    <p>卫星数量：1颗（启月） | 轨道半长轴：3.85×10⁵km</p>
+                    <p>板块数量：8大板块+12小板块</p>
+                    <p>活火山数量：约1200座 | 地震频率（≥6级）：18次/年</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 高维织能文明介绍板块 -->
+        <div class="high-dim-civilization">
+            <h2>二、高维侵略文明：什庭斯克洛（织能文明）</h2>
+            <div class="civilization-content">
+                <h3>核心起源</h3>
+                <p>诞生于距辰星1700万光年的「弦能维度」，以宇宙弦振动为能量本源，文明核心是「织弦术」—— 操控宇宙弦共振构建物质与空间，本质是宇宙弦的「秩序化管理者」。巅峰期掌控12条主宇宙弦、47条次级宇宙弦，社会分为弦能祭司团、织能工匠联盟、守序者军团三大阶层。</p>
+
+                <h3>文明分裂与内战</h3>
+                <ul>
+                    <li>守恒派（72%人口）：以明弦尊者为核心，主张「弦能循环伦理」，反对掠夺低维文明，计划通过弦振共鸣引导辰星弦能结晶修复自身维度。</li>
+                    <li>掠夺派（28%人口）：以暗弦领主为首，主张「低维掠夺论」，认为弦能维度将自然衰减，需吞噬辰星结晶与文明能量，转化为「绝对能量体」。</li>
+                    <li>弦裂战争：掠夺派研发禁忌武器「裂弦炮」，引发5000年战争，最终导致3条主宇宙弦断裂，维度崩塌。</li>
+                </ul>
+
+                <h3>辰星战场核心冲突</h3>
+                <p>维度崩塌前，守恒派形成「守序玄核」（明弦尊者意识+纯净弦能），目标是修复宇宙弦；掠夺派形成「混乱玄狩」（暗弦领主意识+混乱弦能），意图吞噬辰星弦能结晶。两者以能量形态漂流至辰星，开启五轮轮回的抗玄战争，辰星成为秩序与混乱的终极博弈场。</p>
+            </div>
+        </div>
+
+        <!-- 国家卡片容器 -->
+        <div class="country-cards">
+            <!-- 宸曜共和国 -->
+            <div class="country-card">
+                <h2>宸曜共和国</h2>
+                <span class="tag">对标现实：中国（大一统复合型文明）</span>
+                <p>核心文明：「玄韵-量子-宸弦」三位一体技术体系，整合四轮轮回文明成果，全民合议制，全民皆兵的抗玄防线，全球弦能联盟核心国。</p>
+                <a href="chenyao.html" class="btn">查看完整档案</a>
+            </div>
+
+            <!-- 曜穹联邦 -->
+            <div class="country-card">
+                <h2>曜穹联邦</h2>
+                <span class="tag">对标现实：美国（联邦制复合型文明）</span>
+                <p>核心文明：军工主导的科技霸权，能量武器与空间技术极致突破，可控空间跃迁+弦能湮灭炮，全球快速打击能力，科技垄断型抗玄模式。</p>
+                <a href="yaoqiong.html" class="btn">查看完整档案</a>
+            </div>
+
+            <!-- 欧罗巴王国 -->
+            <div class="country-card">
+                <h2>欧罗巴王国</h2>
+                <span class="tag">对标现实：欧盟（君主立宪制复合型文明）</span>
+                <p>核心文明：宸弦与艺术深度融合，弦能净化声波武器+全能抗玄宸弦战士，人文作战理念，王室引领的文明协作，全球宸弦净化联盟发起国。</p>
+                <a href="ouluoba.html" class="btn">查看完整档案</a>
+            </div>
+
+            <!-- 岚域联合体 -->
+            <div class="country-card">
+                <h2>岚域联合体</h2>
+                <span class="tag">对标现实：欧盟（多元融合型文明）</span>
+                <p>核心文明：宸弦与弦能深度融合，弦能净化声波武器+生态防御网络，城邦联合制，多元适配战场环境，跨联盟协同作战枢纽。</p>
+                <a href="lanyu.html" class="btn">查看完整档案</a>
+            </div>
+
+            <!-- 沧溟帝国 -->
+            <div class="country-card">
+                <h2>沧溟帝国</h2>
+                <span class="tag">对标现实：俄罗斯（集权生态型文明）</span>
+                <p>核心文明：生态与空间技术协同进化，巨型序弦生物+地下空间折叠基地，北境防御枢纽，集权化军事体系，极端环境作战专家。</p>
+                <a href="cangming.html" class="btn">查看完整档案</a>
+            </div>
+
+            <!-- 澜洲同盟 -->
+            <div class="country-card">
+                <h2>澜洲同盟</h2>
+                <span class="tag">对标现实：印度+东南亚（宗教玄韵复合型文明）</span>
+                <p>核心文明：玄韵与宗教深度共生，玄韵祭祀大阵+玄韵-宸弦复合型弦修者，高原-海洋双适应防御网络，信仰驱动的抗玄模式。</p>
+                <a href="lanzhou.html" class="btn">查看完整档案</a>
+            </div>
+        </div>
+
+        <!-- 底部信息 -->
+        <div class="footer">
+            <p>档案版本：第五轮回·黑玄纪（玄纪 6128 年） | 高维文明入侵背景 + 辰星全维度参数 + 五国抗玄档案 | 技术支持：弦能-量子融合体系</p>
+        </div>
+    </div>
+</body>
+</html>
